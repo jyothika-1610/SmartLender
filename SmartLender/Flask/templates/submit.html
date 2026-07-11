@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+<title>Prediction Result</title>
+
+<style>
+
+body{
+
+font-family:Arial;
+background:#f4f4f4;
+text-align:center;
+margin-top:120px;
+
+}
+
+.container{
+
+width:50%;
+margin:auto;
+background:white;
+padding:40px;
+border-radius:10px;
+box-shadow:0 0 15px gray;
+
+}
+
+h1{
+
+color:#0d6efd;
+
+}
+
+.result{
+
+font-size:28px;
+color:green;
+margin:30px;
+
+}
+
+button{
+
+padding:12px 25px;
+background:#0d6efd;
+color:white;
+border:none;
+border-radius:5px;
+font-size:18px;
+
+}
+
+button:hover{
+
+background:#084298;
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>Loan Prediction Result</h1>
+
+<div class="result">
+
+{{ prediction }}
+
+</div>
+
+<a href="/predict">
+
+<button>
+
+Predict Another Loan
+
+</button>
+
+</a>
+
+</div>
+
+</body>
+
+</html>
